@@ -1,0 +1,18 @@
+<div class="projects-section container mb-5">
+  <h2 class="section-title text-center mb-5 mt-5">Projects</h2>
+  <div class="row g-4">
+    <div class="col-md-4" *ngFor="let p of projects">
+      <div class="project-card">
+        <div class="image-wrapper">
+          <img [src]="p.image" alt="{{ p.title }}">
+        </div>
+        <h4 class="project-title">{{ p.title }}</h4>
+        <p class="project-desc">{{ p.description }}</p>
+        <div class="mt-3">
+          <a *ngIf="p.demoLink" [href]="p.demoLink" target="_blank" class="btn btn-primary btn-sm me-2">Live Demo</a>
+          <!-- <a [href]="p.githubLink" target="_blank" class="btn btn-outline-light btn-sm">Source Code</a> -->
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
